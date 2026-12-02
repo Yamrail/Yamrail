@@ -158,6 +158,7 @@ Current public status:
 
 - **PUBLIC PREPRINT** — Paper 01 — YamRail / EEA — [jXiv 6109](https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/6109) — DOI: [`10.51094/jxiv.6109`](https://doi.org/10.51094/jxiv.6109) — public preprint observed: 2026-08-19
 - **PUBLIC PREPRINT** — Paper 02 — φLLM / AI Worker — [jXiv 6112](https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/6112) — DOI: [`10.51094/jxiv.6112`](https://doi.org/10.51094/jxiv.6112) — public preprint observed: 2026-08-19
+- **PUBLIC PREPRINT** — Paper 03 — 草輓馬 / Ban'ei AI Challenge — [jXiv 7298](https://jxiv.jst.go.jp/index.php/jxiv/preprint/view/7298) — DOI: [`10.51094/jxiv.7298`](https://doi.org/10.51094/jxiv.7298) — public preprint observed: 2026-12-02
 
 **状態注記：** **PUBLIC PREPRINT** は、査読付き学術誌での採択、査読完了、または第三者による推奨を意味しません。
 
